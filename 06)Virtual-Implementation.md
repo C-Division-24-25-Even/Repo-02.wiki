@@ -4,8 +4,7 @@
 ![image](https://github.com/user-attachments/assets/f03206ec-b916-4bf1-8ba8-11ddace8b2ff)
 
 ## **Tower**
-![image](https://github.com/user-attachments/assets/0ad795de-eb4b-4d26-baf1-65f9a37413ec)
-
+![image](https://github.com/user-attachments/assets/f76998cf-981f-4d90-8ca5-17c55335f559)
 ## **Hub**
 ![image](https://github.com/user-attachments/assets/7be377d1-ae5a-4d3e-895d-ad9455f8c7e5)
 
@@ -15,6 +14,8 @@
 ## **Wing**
 ![image](https://github.com/user-attachments/assets/6a13db8a-bf53-4551-a36a-a59eb0148f13)
 
+## **Nacelle**
+![image](https://github.com/user-attachments/assets/18959a6e-155f-4244-a236-c68e6cca68c1)
 
 
 
