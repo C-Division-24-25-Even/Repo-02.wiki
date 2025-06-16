@@ -17,6 +17,9 @@
 ## **Nacelle**
 ![image](https://github.com/user-attachments/assets/18959a6e-155f-4244-a236-c68e6cca68c1)
 
+## **Planetary Gears**
+![Screenshot 2025-06-16 203658](https://github.com/user-attachments/assets/00dfbb28-9e36-4b24-b0cb-ce651e0e803a)
+
 
 
 # **3D Sketches**
@@ -40,11 +43,15 @@
 # **Wings with generator box**
 ![image](https://github.com/user-attachments/assets/2f22ca57-3d0e-4288-b491-3445ee37c88e)
 
+# **Planetary Gear**
+![image](https://github.com/user-attachments/assets/4b7f357c-11c6-43e3-8d94-5c825e1c1fd1)
+
+
 # **Assembled Design**
 ![image](https://github.com/user-attachments/assets/822fe735-48f9-4931-84be-008221051394)
 
 
 # **Circuit Diagram**
-![image](https://github.com/user-attachments/assets/226a5a26-40f9-41b4-afff-92e7554ac7a1)
+
 
 
