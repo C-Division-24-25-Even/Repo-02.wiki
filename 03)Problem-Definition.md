@@ -1,4 +1,6 @@
-![image](https://github.com/user-attachments/assets/d2fe1a60-dba1-4b2e-9548-a5682ad80e9a)
+
+![image](https://github.com/user-attachments/assets/857552a5-c7f0-4d79-a38a-c2d9b6b73256)
+
 
 # **PROBLEM DEFINITION**
 ## **Version 1.1:**
