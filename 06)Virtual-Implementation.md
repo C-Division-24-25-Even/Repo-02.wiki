@@ -18,7 +18,7 @@
 ![image](https://github.com/user-attachments/assets/18959a6e-155f-4244-a236-c68e6cca68c1)
 
 ## **Planetary Gears**
-![Screenshot 2025-06-16 203658](https://github.com/user-attachments/assets/00dfbb28-9e36-4b24-b0cb-ce651e0e803a)
+![image](https://github.com/user-attachments/assets/4b7f357c-11c6-43e3-8d94-5c825e1c1fd1)
 
 
 
@@ -44,7 +44,7 @@
 ![image](https://github.com/user-attachments/assets/2f22ca57-3d0e-4288-b491-3445ee37c88e)
 
 # **Planetary Gear**
-![image](https://github.com/user-attachments/assets/4b7f357c-11c6-43e3-8d94-5c825e1c1fd1)
+![Screenshot 2025-06-16 203658](https://github.com/user-attachments/assets/00dfbb28-9e36-4b24-b0cb-ce651e0e803a)
 
 
 # **Assembled Design**
