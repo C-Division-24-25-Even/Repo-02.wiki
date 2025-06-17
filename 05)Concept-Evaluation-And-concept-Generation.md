@@ -5,10 +5,11 @@
 ![image](https://github.com/user-attachments/assets/1c832c06-900a-4091-9e1b-64211a4cb952)
 
 # **Selected Design**
-![image](https://github.com/user-attachments/assets/55537868-f948-4585-b3ff-2137eac30356)
+![Screenshot 2025-06-17 154505](https://github.com/user-attachments/assets/0e70cdbb-3942-425d-996b-102b2cb58e0f)
 
 # **Function Clustering**
-![image](https://github.com/user-attachments/assets/e0326d35-b008-4123-8a6d-008787b10e0d)
+![Screenshot 2025-06-17 154332](https://github.com/user-attachments/assets/2df77834-85b7-4f26-a1a7-c68770f106af)
+
 
 # **System Interaction**
 ![image](https://github.com/user-attachments/assets/3d13d87c-a600-4692-a3eb-4a9d8d6286da)
