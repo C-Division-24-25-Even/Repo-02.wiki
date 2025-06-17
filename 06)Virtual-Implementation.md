@@ -54,5 +54,8 @@
 # **Circuit Diagram**
 ![image](https://github.com/user-attachments/assets/96d822fe-0f21-48dd-9880-0cc5f2185477)
 
+# **Bill Of Materials**
+![image](https://github.com/user-attachments/assets/469a2fce-e90e-48b3-9d89-e4ab10c73559)
+
 
 
