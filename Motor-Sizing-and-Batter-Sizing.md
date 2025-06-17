@@ -39,15 +39,27 @@ F=mg=0.8783kg * 981cm/s^2
     =861.85kg cm/s^2
 
 T=Fr=861.85 kg cm/s^2 * 2cm
+
     =1723kg cm^2/s^2
+
 Torque with FOS
+
 t=1.757kg cm *1.5
+
  =2.635kg cm
 
+
+
 DC motor
+
 Mass=1.8kg
+
 r=2 cm
+
 FOS=1.5
+
 T=1.8 * 2 * 1.5
+
  =5.4kg cm
+
 RPM=>30
