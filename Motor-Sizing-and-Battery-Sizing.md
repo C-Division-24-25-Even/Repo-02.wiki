@@ -1,3 +1,4 @@
+# Stepper Motor
 Mass of the box, hub, blades :M=845g =0.845kg
 
 Height of all gear, H=6mm
