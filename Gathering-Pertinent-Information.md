@@ -1,19 +1,21 @@
-## ** Overview of Educational Bot on Wind Turbine Mechanics **
+# Overview of Educational Bot on Wind Turbine Mechanics 
 This educational bot is a classroom-focused prototype designed to demonstrate the working of a planetary gear mechanism within wind turbines. Its main objective is to help students understand how wind turbines efficiently generate electricity by adjusting the orientation of the turbine blades to align with wind direction, minimizing energy loss. This project blends mechanical insight with visual learning to simplify complex engineering principles.
 Components of the Educational Bot
 The bot is composed of several integrated components that work together to deliver an interactive learning experience:
 Planetary Gear Mechanism: A compact gear system that shows how multiple gears interact to adjust turbine rotation efficiently, ensuring maximum energy capture.
 
-# **DC Motors / Servo Motors: ** 
+# DC Motors / Servo Motors: 
 
 Used to drive the gear system and simulate blade rotation or yaw mechanism for alignment.
 
-# ** Sensors (e.g., Wind Direction or Position Sensors): ** Help demonstrate how real turbines detect wind direction to realign the blades automatically.
+# Sensors (e.g., Wind Direction or Position Sensors): 
+Help demonstrate how real turbines detect wind direction to realign the blades automatically.
 
-# **Microcontroller (ESP32): ** 
+# Microcontroller (ESP32): 
 Acts as the brain of the system, programmed to control the motors and sensors, and supports wireless features.
 Wi-Fi Module/Web Interface: Allows users to control or observe the bot via a webpage, adding a smart learning dimension.
-Display or Indicators: Shows real-time gear motion or wind direction feedback, enhancing visual clarity.
+# Display or Indicators: 
+Shows real-time gear motion or wind direction feedback, enhancing visual clarity.
 Working Concept of the Bot
 This bot simulates how a wind turbine uses a planetary gear mechanism to:
 Increase torque while reducing the size of the gearbox.
@@ -27,13 +29,18 @@ Renewable Energy Demonstration: Shows how wind turbines generate electricity eff
 Automation and IoT Learning: Introduces students to smart control via ESP32 and web interfaces.
 Project-Based Learning: Encourages hands-on experience with real-world engineering concepts.
 Benefits of the Educational Bot
-Interactive Learning: Visual and functional representation aids better understanding than textbook diagrams.
-Hands-on Engagement: Students get to see how mechanical systems respond to control inputs or environmental changes.
-Compact and Portable: Designed to be used easily in classrooms or labs.
-Low-Cost Prototype: Uses affordable components to keep the setup budget-friendly.
-Supports Remote Learning: Wi-Fi capabilities allow demonstrations through web pages or smart devices.
+# Interactive Learning: 
+Visual and functional representation aids better understanding than textbook diagrams.
+# Hands-on Engagement: 
+Students get to see how mechanical systems respond to control inputs or environmental changes.
+# Compact and Portable: 
+Designed to be used easily in classrooms or labs.
+# Low-Cost Prototype: 
+Uses affordable components to keep the setup budget-friendly.
+# Supports Remote Learning: 
+Wi-Fi capabilities allow demonstrations through web pages or smart devices.
 Challenges and Limitations
-Limited Real-World Load Simulation: 
+# Limited Real-World Load Simulation: 
 The model may not simulate high wind or load conditions.
 
 # ** Requires Basic Programming Skills: ** 
