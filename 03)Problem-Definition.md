@@ -4,12 +4,30 @@
 
 # **PROBLEM DEFINITION**
 ## **Version 1.1:**
-Version 1.1- Design a classroom-based mechatronic model that teaches the concept of the yaw system in a wind turbine. The model should cater to visual learning styles, ensuring students can understand the system through clear observation of internal components. It should include safety features and allow partial user control over nacelle and wing rotation for better engagement. The model must be portable, suitable for classroom use, and easy to set up. Each demonstration should last between 1 to 2 minutes to maintain student focus. The user should be able to stop the model at any time to explain what’s happening. The model must operate without relying on voice-based commands and follow constraints of a ₹4000 budget and maximum dimensions of 2ft x 2ft x 2ft.
+Version 1.1-Design and develop an educational bot to teach the Yaw System in Wind Turbine Systems with the help of planetary gear mechanism using visual learning methods. The bot should demonstrate its lesson in 1–2 minutes, be suitable for a classroom environment, and support pause functionality to help explain what’s happening. The model should also allow the user to see its internal parts.
+
+Identifying the objectives
+Teach the yaw system in wind turbine systems, using planetary gear mechanism
+Use visual learning
+Be suitable for a classroom environment
+Allow viewing of internal parts
+Support pausing during demonstration to explain what is happening 
+
 
 ## **Version 1.2:**
 
-Version 1.2-Develop a classroom-friendly mechatronic model that explains the yaw mechanism in wind turbines, specifically tailored for visual learners. The design must incorporate safety measures and enable users to control nacelle and wing rotation to enhance understanding. It should be portable and easily operable in a classroom environment, with demonstrations lasting around 1 to 2 minutes. The model should offer internal visibility to help students comprehend the mechanism better and allow the teacher or student to stop it anytime during use. The design must be non-voice-based to align with classroom practicality, remain within a ₹4000 budget, and fit within 2ft x 2ft x 2ft dimensions.
+Version 1.2-Design and develop an educational bot for teaching the Yaw System in Wind Turbine Systems with the help of planetary gear mechanism through visual learning. The bot should deliver 1–2 minute demonstrations, be usable in a classroom environment, support pause functionality and allow internal part visibility. The model must follow the constraints of a Rs 4000 budget and maximum dimensions of 2ft x 2ft x 2ft.
+
+Identifying the constraints
+Budget must not exceed Rs 4000
+Dimensions must be limited to 2ft x 2ft x 2ft
+Duration of the demonstration should be within 1-2 minutes 
 
 ## **Version 1.3:**
 
-Version 1.3- Create a portable, classroom-optimized mechatronic model that demonstrates the yaw system in wind turbines, supporting visual learning by exposing internal gear and motion mechanisms. The model should be safe, allow partial manual control over nacelle and wing movements, and support stopping whenever needed for explanations. It should not depend on voice operation and be confined to a budget of ₹4000 and a maximum size of 2ft x 2ft x 2ft. Demonstrations should be concise, lasting 1 to 2 minutes, making the model ideal for regular classroom sessions. The focus should be on interactivity, visual clarity, and safety, all while explaining how the yaw system functions in wind turbines.
+Version 1.3-Design and develop an educational bot for teaching the Yaw System in Wind Turbine Systems with the help of planetary gear mechanism through visual learning. The bot should deliver 1–2 minute demonstrations, be usable in a classroom environment, support pause functionality and allow internal part visibility. The model must follow the constraints of a Rs 4000 budget and maximum dimensions of 2ft x 2ft x 2ft.
+
+Identifying the functions
+Control wings rotation and nacelle rotation
+Be portable
+No voice working 
