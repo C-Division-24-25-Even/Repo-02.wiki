@@ -51,7 +51,7 @@ t=1.757kg cm *1.5
 
 
 
-DC motor
+# DC motor
 
 Mass=1.8kg
 
