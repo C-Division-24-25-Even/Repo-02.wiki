@@ -43,28 +43,31 @@ Challenges and Limitations
 # Limited Real-World Load Simulation: 
 The model may not simulate high wind or load conditions.
 
-# ** Requires Basic Programming Skills: ** 
+# Requires Basic Programming Skills:  
 Setup and customization need some familiarity with ESP32 and Arduino IDE.
 
-# **Not Suitable for Outdoor Use: **
+# Not Suitable for Outdoor Use: 
 
 Being a prototype, it's optimized for indoor demonstration.
 
-# **Scaling Limitations: **
+# Scaling Limitations: 
 Intended for concept demonstration, not actual energy generation.
-## * Future Enhancements *
-# **AI-Based Wind Prediction: **
+##  Future Enhancements 
+# AI-Based Wind Prediction: 
 
 Integrating machine learning to simulate smart wind adjustment.
 More Realistic Wind Simulation: Adding a fan setup to create variable wind scenarios.
 Mobile App Interface: Extending control beyond web page for easier access.
-# **Data Logging and Analytics:**
+# Data Logging and Analytics:
 
 Tracking wind direction and gear response for analysis and reports.Related Videos & Resources
 
 
 Here are some videos and references to understand the background of planetary gear systems in wind turbines:
 https://youtu.be/8bSjg_6XbCY?feature=shared
+
 https://youtu.be/y6fG-aIP_PU?feature=shared
+
 https://youtu.be/a1T8JYK28P4?feature=shared
+
 https://youtu.be/qSWm_nprfqE?feature=shared
